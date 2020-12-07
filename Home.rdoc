@@ -42,4 +42,3 @@ To add them we need to convert the integer to the string
     I Love Simran.
     Palat Palat Palat
     “””
-
